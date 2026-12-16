@@ -227,16 +227,7 @@ boldenr::plot_state_serotype(dataset = x,
 
 :::
 
-#### [**Casos Confirmados por Estado**]{style="color:#611232"}
 
-```{r heatmap_confirmados_state}
-heatmap_confirmados(dataset = x, 
-                    year = 2026, 
-                    size_text = 3, 
-                    state = TRUE,
-                    alpha_text = .2,
-                    EDO = TRUE)
-```
 
 #### [**Casos Confirmados por Estado**]{style="color:#611232"}
 
